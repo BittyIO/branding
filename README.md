@@ -6,13 +6,13 @@ Whether you are a developer, designer, or contributor, this is the go-to place t
 
 ## Contents
 
-- `svg/horizontal/`, `svg/vertical/` — "Bitty" wordmark lockups with the vault mark, in each wordmark colour variant.
+- `svg/horizontal/`, `svg/vertical/` — "Bitty" wordmark lockups with the app icon (as iOS shows it, corners rounded at 22.4% of its width), in each wordmark colour variant.
 - `svg/mark.svg` — vault mark (vault wheel with engraved "B" hub, B rotated −19°), transparent background.
 - `svg/app-icon.svg` — full app icon (mark on brushed-steel square), vector source.
 - `PNG/app-icon/` — app icon PNGs, 16 → 1024px.
 - `AppIcon.appiconset/` — drop-in Xcode asset catalog icon set (square, opaque; iOS applies the corner mask).
 - `PNG/x/` — X/Twitter avatar (`x-avatar-400.png` to upload; X crops to a circle).
-- `favicon/` — website favicons + `site.webmanifest`. `favicon.svg` / `.ico` / `favicon-*.png` are the handles + B only (the SVG adapts to light/dark mode); `apple-touch-icon.png` and `icon-*.png` are the full app icon. Copy into the site root and add:
+- `favicon/` — website favicons + `site.webmanifest`. `favicon.svg` / `.ico` / `favicon-*.png` are the app icon with the logo's rounded corners, transparent outside them; `apple-touch-icon.png` and `icon-*.png` are the full app icon, square (iOS and Android round those themselves). Copy into the site root and add:
 
   ```html
   <link rel="icon" href="/favicon.ico" sizes="any">
